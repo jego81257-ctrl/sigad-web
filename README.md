@@ -2,6 +2,9 @@
 
 Plataforma integral para gestión de alistamiento, control de calidad, producción y despacho de equipos.
 
+**Repositorio GitHub:** [github.com/jego81257-ctrl/sigad-web](https://github.com/jego81257-ctrl/sigad-web)  
+*(En la interfaz en español puede aparecer como «web de Siad»; la rama `main` se muestra como «principal».)*
+
 ## Cómo ejecutar SIGAD (Windows — desarrollo local)
 
 ### Requisitos
